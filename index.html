@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Angel | Service Especializado en Artefactos a Gas</title>
+    <meta name="description" content="Reparación, mantenimiento y calibración de artefactos a gas en Avellaneda, Zona Sur y CABA. Cocinas, calefones, termotanques y estufas.">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                    colors: {
+                        petrol: { 800: '#0f2942', 900: '#0a1c2e', 950: '#06121e' },
+                        flame: { blue: '#0ea5e9', orange: '#f97316', hover: '#ea580c' }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-slate-800 bg-slate-50 antialiased selection:bg-flame-blue selection:text-white">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-40 w-full bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="#inicio" class="flex items-center gap-2.5">
+                    <div class="w-10 h-10 rounded-xl bg-petrol-900 flex items-center justify-center text-flame-blue shadow-sm">
+                        <i data-lucide="flame" class="w-6 h-6"></i>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-extrabold text-xl tracking-tight text-petrol-900 leading-none">Service Angel</span>
+                        <span class="text-xs font-semibold text-flame-orange tracking-wider uppercase mt-0.5">Avellaneda • Zona Sur • CABA</span>
+                    </div>
+                </a>
+
+                <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+                    <a href="#servicios" class="hover:text-petrol-900 transition-colors">Servicios</a>
+                    <a href="#metodo" class="hover:text-petrol-900 transition-colors">Cómo trabajamos</a>
+                    <a href="#zonas" class="hover:text-petrol-900 transition-colors">Zonas</a>
+                    <a href="#contacto" class="hover:text-petrol-900 transition-colors">Contacto</a>
+                </nav>
+
+                <a href="https://wa.me/5491124825366?text=Hola%20Service%20Angel%2C%20quisiera%20hacer%20una%20consulta." target="_blank" rel="noopener noreferrer"
+                    class="hidden md:inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold px-5 py-2.5 rounded-xl shadow-sm transition-colors">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i>
+                    WhatsApp
+                </a>
+
+                <button id="mobile-menu-btn" aria-label="Abrir menú" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-2 pb-5 space-y-1 shadow-lg">
+            <a href="#servicios" class="mobile-link block px-3 py-2.5 rounded-lg font-medium text-slate-700 hover:bg-slate-50">Servicios</a>
+            <a href="#metodo" class="mobile-link block px-3 py-2.5 rounded-lg font-medium text-slate-700 hover:bg-slate-50">Cómo trabajamos</a>
+            <a href="#zonas" class="mobile-link block px-3 py-2.5 rounded-lg font-medium text-slate-700 hover:bg-slate-50">Zonas</a>
+            <a href="#contacto" class="mobile-link block px-3 py-2.5 rounded-lg font-medium text-slate-700 hover:bg-slate-50">Contacto</a>
+            <a href="https://wa.me/5491124825366?text=Hola%20Service%20Angel%2C%20quisiera%20solicitar%20un%20turno." target="_blank" rel="noopener noreferrer"
+                class="mobile-link mt-2 flex items-center justify-center gap-2 w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-4 py-3 rounded-xl">
+                <i data-lucide="message-circle" class="w-5 h-5"></i>
+                Escribir por WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="inicio" class="relative bg-petrol-900 text-white overflow-hidden">
+        <div class="absolute inset-0 opacity-15 pointer-events-none">
+            <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-flame-blue blur-3xl"></div>
+            <div class="absolute bottom-0 left-10 w-72 h-72 rounded-full bg-flame-orange blur-3xl"></div>
+        </div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-flame-blue text-xs sm:text-sm font-medium mb-6">
+                    <i data-lucide="shield-check" class="w-4 h-4"></i>
+                    <span>Diagnóstico preciso • Seguridad y garantía</span>
+                </div>
+                <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight mb-6">
+                    Service de Artefactos a Gas en <span class="text-flame-blue">Avellaneda</span>, Zona Sur y <span class="text-flame-blue">CABA</span>
+                </h1>
+                <p class="text-lg sm:text-xl text-slate-300 leading-relaxed mb-10 max-w-2xl">
+                    Reparación, mantenimiento y calibración exacta de cocinas, hornos, calefones, termotanques y estufas. Priorizamos una combustión limpia (llama azul) y cero pérdidas.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="https://wa.me/5491124825366?text=Hola%20Service%20Angel%2C%20quisiera%20pedir%20un%20turno." target="_blank" rel="noopener noreferrer"
+                        class="inline-flex items-center justify-center gap-2.5 bg-flame-orange hover:bg-flame-hover text-white font-semibold px-7 py-4 rounded-xl shadow-lg transition-colors">
+                        <i data-lucide="message-circle" class="w-5 h-5"></i>
+                        Pedir Turno por WhatsApp
+                    </a>
+                    <a href="#contacto" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold px-7 py-4 rounded-xl transition-colors">
+                        Completar Formulario
+                        <i data-lucide="arrow-down" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-flame-orange font-bold text-sm uppercase tracking-wider">Servicios</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-petrol-900 mt-2 mb-4">¿En qué te podemos ayudar?</h2>
+                <p class="text-slate-600 text-lg">Trabajamos con todas las marcas y modelos de uso doméstico.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:border-flame-blue/50 hover:shadow-md transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-petrol-900 text-flame-blue flex items-center justify-center mb-5"><i data-lucide="flame" class="w-6 h-6"></i></div>
+                    <h3 class="text-lg font-bold text-petrol-900 mb-2">Cocinas y Hornos</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Pérdidas de gas, perillas trabadas, cambio de termocuplas, encendido electrónico y puesta a punto de hornos.</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:border-flame-blue/50 hover:shadow-md transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-petrol-900 text-flame-blue flex items-center justify-center mb-5"><i data-lucide="droplets" class="w-6 h-6"></i></div>
+                    <h3 class="text-lg font-bold text-petrol-900 mb-2">Calefones y Termotanques</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Limpieza de serpentina, cambio de diafragma, válvulas de seguridad, ánodo de magnesio y pilotos que se apagan.</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:border-flame-blue/50 hover:shadow-md transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-petrol-900 text-flame-blue flex items-center justify-center mb-5"><i data-lucide="wind" class="w-6 h-6"></i></div>
+                    <h3 class="text-lg font-bold text-petrol-900 mb-2">Estufas y Tiro Balanceado</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Limpieza de quemadores y pilotos, revisión de tiraje y evacuación de gases para prevenir monóxido de carbono.</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:border-flame-orange/50 hover:shadow-md transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-petrol-900 text-flame-orange flex items-center justify-center mb-5"><i data-lucide="gauge" class="w-6 h-6"></i></div>
+                    <h3 class="text-lg font-bold text-petrol-900 mb-2">Inyectores y Calibración</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Conversión de gas natural a envasado (y viceversa) y ajuste de inyectores con calizuar para lograr llama azul estable.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cómo trabajamos -->
+    <section id="metodo" class="py-20 bg-slate-100 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="text-flame-blue font-bold text-sm uppercase tracking-wider">Precisión Técnica</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-petrol-900 mt-2 mb-5">Seguridad real en cada visita</h2>
+                    <p class="text-slate-600 text-lg mb-8">Un artefacto mal regulado gasta de más, ensucia las ollas con hollín y puede ser peligroso. Revisamos todo a fondo antes de entregar el trabajo.</p>
+                    <div class="space-y-5">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-lg bg-sky-100 text-sky-700 flex items-center justify-center shrink-0"><i data-lucide="wrench" class="w-5 h-5"></i></div>
+                            <div>
+                                <h3 class="font-bold text-petrol-900">Calibración con calizuar</h3>
+                                <p class="text-slate-600 text-sm mt-1">Medición y ajuste exacto de cada pico inyector según el tipo de gas y la presión de red.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-lg bg-orange-100 text-flame-orange flex items-center justify-center shrink-0"><i data-lucide="shield-alert" class="w-5 h-5"></i></div>
+                            <div>
+                                <h3 class="font-bold text-petrol-900">Control de fugas y hermeticidad</h3>
+                                <p class="text-slate-600 text-sm mt-1">Verificación de llaves, uniones y conexiones flexibles para descartar cualquier pérdida.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0"><i data-lucide="check-circle-2" class="w-5 h-5"></i></div>
+                            <div>
+                                <h3 class="font-bold text-petrol-900">Presupuesto claro antes de reparar</h3>
+                                <p class="text-slate-600 text-sm mt-1">Diagnóstico honesto, repuestos confiables y espacio de trabajo limpio al terminar.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-petrol-900 rounded-3xl p-8 sm:p-10 text-white shadow-xl">
+                    <p class="text-flame-blue text-xs font-bold uppercase tracking-widest mb-3">Compromiso Service Angel</p>
+                    <h3 class="text-2xl font-bold mb-6">¿Qué te llevás en cada service?</h3>
+                    <ul class="space-y-4 text-slate-200 text-sm sm:text-base">
+                        <li class="flex items-center gap-3"><i data-lucide="check" class="w-5 h-5 text-flame-blue shrink-0"></i>Llama azul pareja, sin puntas amarillas.</li>
+                        <li class="flex items-center gap-3"><i data-lucide="check" class="w-5 h-5 text-flame-blue shrink-0"></i>Menor consumo de gas y mejor rendimiento.</li>
+                        <li class="flex items-center gap-3"><i data-lucide="check" class="w-5 h-5 text-flame-blue shrink-0"></i>Control de ventilación y tiraje.</li>
+                        <li class="flex items-center gap-3"><i data-lucide="check" class="w-5 h-5 text-flame-blue shrink-0"></i>Atención directa por WhatsApp.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Zonas -->
+    <section id="zonas" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="text-flame-orange font-bold text-sm uppercase tracking-wider">Cobertura</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-petrol-900 mt-2 mb-4">Zonas de atención</h2>
+            <p class="text-slate-600 text-lg max-w-2xl mx-auto mb-10">Atendemos a domicilio en todo el partido de Avellaneda, Zona Sur y barrios seleccionados de CABA.</p>
+            <div class="flex flex-wrap justify-center gap-3 max-w-4xl mx-auto">
+                <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-100 border border-slate-200 text-petrol-900 font-semibold text-sm"><i data-lucide="map-pin" class="w-4 h-4 text-flame-orange"></i>Avellaneda Centro</span>
+                <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-100 border border-slate-200 text-petrol-900 font-semibold text-sm"><i data-lucide="map-pin" class="w-4 h-4 text-flame-orange"></i>Wilde</span>
+                <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-100 border border-slate-200 text-petrol-900 font-semibold text-sm"><i data-lucide="map-pin" class="w-4 h-4 text-flame-orange"></i>Sarandí</span>
+                <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-100 border border-slate-200 text-petrol-900 font-semibold text-sm"><i data-lucide="map-pin" class="w-4 h-4 text-flame-orange"></i>Villa Domínico</span>
+                <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-100 border border-slate-200 text-petrol-900 font-semibold text-sm"><i data-lucide="map-pin" class="w-4 h-4 text-flame-orange"></i>Dock Sud</span>
+                <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-100 border border-slate-200 text-petrol-900 font-semibold text-sm"><i data-lucide="map-pin" class="w-4 h-4 text-flame-orange"></i>Lanús y Gerli</span>
+                <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-100 border border-slate-200 text-petrol-900 font-semibold text-sm"><i data-lucide="map-pin" class="w-4 h-4 text-flame-orange"></i>Quilmes / Bernal</span>
+                <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-100 border border-slate-200 text-petrol-900 font-semibold text-sm"><i data-lucide="map-pin" class="w-4 h-4 text-flame-orange"></i>Barracas / La Boca</span>
+                <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-100 border border-slate-200 text-petrol-900 font-semibold text-sm"><i data-lucide="map-pin" class="w-4 h-4 text-flame-orange"></i>CABA (Consultar)</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-20 bg-slate-100 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-flame-orange font-bold text-sm uppercase tracking-wider">Contacto</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-petrol-900">Coordiná tu visita hoy</h2>
+                    <p class="text-slate-600 text-lg">Dejanos los datos del artefacto y tu barrio. Al enviar se abre WhatsApp con el mensaje listo para responderte rápido.</p>
+                    <div class="space-y-4 pt-2">
+                        <a href="https://wa.me/5491124825366" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3.5 text-slate-700 hover:text-petrol-900">
+                            <div class="w-10 h-10 rounded-xl bg-white border border-slate-200 flex items-center justify-center text-emerald-600"><i data-lucide="message-circle" class="w-5 h-5"></i></div>
+                            <div>
+                                <p class="text-xs text-slate-500 font-medium">WhatsApp directo</p>
+                                <p class="font-bold text-petrol-900">+54 9 11 2482-5366</p>
+                            </div>
+                        </a>
+                        <div class="flex items-center gap-3.5 text-slate-700">
+                            <div class="w-10 h-10 rounded-xl bg-white border border-slate-200 flex items-center justify-center text-flame-blue"><i data-lucide="clock" class="w-5 h-5"></i></div>
+                            <div>
+                                <p class="text-xs text-slate-500 font-medium">Horario de atención</p>
+                                <p class="font-bold text-petrol-900">Lunes a Sábados de 8:00 a 20:00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-sm">
+                    <form id="whatsapp-form" class="space-y-5">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="nombre" class="block text-sm font-semibold text-petrol-900 mb-1.5">Nombre</label>
+                                <input id="nombre" type="text" required placeholder="Ej. Martín Gómez" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-flame-blue text-sm">
+                            </div>
+                            <div>
+                                <label for="zona" class="block text-sm font-semibold text-petrol-900 mb-1.5">Barrio / Zona</label>
+                                <input id="zona" type="text" required placeholder="Ej. Wilde, Avellaneda" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-flame-blue text-sm">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="artefacto" class="block text-sm font-semibold text-petrol-900 mb-1.5">Artefacto</label>
+                            <select id="artefacto" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-flame-blue text-sm bg-white">
+                                <option value="Cocina / Horno">Cocina / Horno</option>
+                                <option value="Calefón / Termotanque">Calefón / Termotanque</option>
+                                <option value="Estufa / Tiro Balanceado">Estufa / Tiro Balanceado</option>
+                                <option value="Calibración / Conversión de Inyectores">Calibración / Conversión de Inyectores</option>
+                                <option value="Revisión de Fugas / Hermeticidad">Revisión de Fugas / Hermeticidad</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="detalle" class="block text-sm font-semibold text-petrol-900 mb-1.5">¿Qué falla presenta?</label>
+                            <textarea id="detalle" rows="3" placeholder="Ej. Se apaga el piloto, llama amarilla, pérdida..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-flame-blue text-sm"></textarea>
+                        </div>
+                        <button type="submit" class="w-full inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-6 py-4 rounded-xl shadow-md transition-colors">
+                            <i data-lucide="send" class="w-5 h-5"></i>
+                            Enviar Consulta por WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-petrol-950 text-slate-400 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm">
+            <div class="flex items-center gap-2 text-white font-semibold">
+                <i data-lucide="flame" class="w-5 h-5 text-flame-blue"></i>
+                <span>Service Angel • +54 9 11 2482-5366</span>
+            </div>
+            <p class="text-center sm:text-right">Ante olor a gas, cerrá la llave de paso, no enciendas luces y ventilá el ambiente.</p>
+        </div>
+    </footer>
+
+    <!-- Botón flotante WhatsApp -->
+    <a href="https://wa.me/5491124825366?text=Hola%20Service%20Angel%2C%20quisiera%20hacer%20una%20consulta." target="_blank" rel="noopener noreferrer" aria-label="Abrir WhatsApp"
+        class="fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-xl flex items-center justify-center transition-transform hover:scale-105">
+        <i data-lucide="message-circle" class="w-7 h-7"></i>
+    </a>
+
+    <script>
+        lucide.createIcons();
+
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+        mobileBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+        const WHATSAPP_PHONE = '5491124825366';
+        document.getElementById('whatsapp-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const nombre = document.getElementById('nombre').value.trim();
+            const zona = document.getElementById('zona').value.trim();
+            const artefacto = document.getElementById('artefacto').value;
+            const detalle = document.getElementById('detalle').value.trim();
+
+            const mensaje = [
+                'Hola Service Angel, quisiera solicitar un turno:',
+                `• Nombre: ${nombre}`,
+                `• Zona: ${zona}`,
+                `• Artefacto: ${artefacto}`,
+                detalle ? `• Detalle: ${detalle}` : null
+            ].filter(Boolean).join('\n');
+
+            window.open(`https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(mensaje)}`, '_blank', 'noopener,noreferrer');
+        });
+    </script>
+</body>
+</html>
